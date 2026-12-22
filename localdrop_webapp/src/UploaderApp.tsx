@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { QRCodeSVG } from 'qrcode.react';
 import JSZip from 'jszip';
+import TransferHero from './components/TransferHero';
 
 const CHUNK_SIZE = 1 * 1024 * 1024;
 
@@ -93,55 +94,6 @@ function Workflow() {
         ))}
       </ol>
     </section>
-  );
-}
-
-function CrossDeviceIllustration() {
-  return (
-    <div className="cross-device-illustration" aria-label="Files transferring between devices" role="img">
-      <div className="illustration-laptop">
-        <div className="laptop-screen-content">
-          <div className="device-mini-ui laptop-mini-ui">
-            <div className="mini-brand">
-              <span className="mini-brand-mark material-icons-round">bolt</span>
-              <strong>LocalDrop</strong>
-            </div>
-            <div className="laptop-mini-body">
-              <strong className="laptop-mini-title">Drop it.<br />Share it.</strong>
-              <div className="laptop-mini-drop">
-                <span className="material-icons-round">cloud_upload</span>
-                <span>Choose files</span>
-              </div>
-              <div className="laptop-mini-action">Create drop</div>
-            </div>
-          </div>
-        </div>
-        <img src="/laptop-frame.png" alt="" aria-hidden="true" />
-      </div>
-      <div className="transfer-path" aria-hidden="true">
-        <span></span><span></span><span></span>
-      </div>
-      <div className="illustration-phone">
-        <div className="phone-screen-content">
-          <div className="device-mini-ui phone-mini-ui">
-            <div className="mini-brand">
-              <span className="mini-brand-mark material-icons-round">bolt</span>
-              <strong>LocalDrop</strong>
-            </div>
-            <strong className="phone-mini-title">Drop it.<br />Share it.</strong>
-            <div className="phone-mini-card">
-              <strong>Send files</strong>
-              <span className="phone-mini-upload">
-                <span className="material-icons-round">cloud_upload</span>
-                Choose files
-              </span>
-              <span className="phone-mini-action">Create drop</span>
-            </div>
-          </div>
-        </div>
-        <img src="/mobile-phone-frame.png" alt="" aria-hidden="true" />
-      </div>
-    </div>
   );
 }
 
@@ -510,7 +462,7 @@ export default function UploaderApp() {
             </div>
             <p>Transfer files between devices with a pairing code and PIN.</p>
           </div>
-          <CrossDeviceIllustration />
+          <TransferHero />
         </section>
 
         <section className="functional-card" aria-label="LocalDrop transfer">
