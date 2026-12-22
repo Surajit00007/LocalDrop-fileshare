@@ -139,8 +139,7 @@ function CrossDeviceIllustration() {
             </div>
           </div>
         </div>
-        <img className="phone-frame-desktop" src="/phone-frame.png" alt="" aria-hidden="true" />
-        <img className="phone-frame-mobile" src="/mobile-phone-frame.png" alt="" aria-hidden="true" />
+        <img src="/mobile-phone-frame.png" alt="" aria-hidden="true" />
       </div>
     </div>
   );
