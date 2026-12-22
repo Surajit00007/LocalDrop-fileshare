@@ -100,15 +100,19 @@ function CrossDeviceIllustration() {
   return (
     <div className="cross-device-illustration" aria-label="Files transferring between devices" role="img">
       <div className="illustration-laptop">
-        <div className="laptop-screen"><span className="device-file"><span className="material-icons-round">insert_drive_file</span></span></div>
-        <div className="laptop-base"></div>
+        <div className="laptop-screen-content">
+          <span className="device-file"><span className="material-icons-round">insert_drive_file</span></span>
+        </div>
+        <img src="/laptop-frame.png" alt="" aria-hidden="true" />
       </div>
       <div className="transfer-path" aria-hidden="true">
         <span></span><span></span><span></span>
       </div>
       <div className="illustration-phone">
-        <div className="phone-speaker"></div>
-        <div className="phone-screen"><span className="material-icons-round">download</span></div>
+        <div className="phone-screen-content">
+          <span className="material-icons-round">download</span>
+        </div>
+        <img src="/phone-frame.png" alt="" aria-hidden="true" />
       </div>
     </div>
   );
