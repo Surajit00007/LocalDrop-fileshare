@@ -932,6 +932,90 @@ a { color: inherit; }
 }
 @keyframes spin { to { transform: rotate(360deg); } }
 
+@media (min-width: 900px) and (max-height: 800px) {
+  .brand-header { height: 58px; }
+  .brand-mark { width: 36px; height: 36px; }
+  .main-grid {
+    padding: 8px 0;
+    gap: clamp(20px, 2.5vw, 36px);
+  }
+  .hero-panel { padding-top: 0; }
+  .hero-copy h1 {
+    font-size: clamp(42px, 7vh, 56px);
+    letter-spacing: -3px;
+  }
+  .hero-copy p {
+    margin-top: 10px;
+    font-size: 15px;
+  }
+  .hero-bolt {
+    width: 42px;
+    height: 42px;
+    font-size: 26px;
+  }
+  .cross-device-illustration {
+    height: clamp(120px, 21vh, 168px);
+    margin: 0 auto;
+  }
+  .illustration-laptop { transform: scale(.78); }
+  .illustration-phone { transform: scale(.8); }
+  .workflow { margin-top: 0; }
+  .workflow h2 {
+    margin-bottom: 8px;
+    font-size: 19px;
+  }
+  .workflow ol { gap: 6px; }
+  .workflow li { gap: 6px; }
+  .step-number {
+    width: 24px;
+    height: 24px;
+    font-size: 11px;
+  }
+  .workflow strong { font-size: 11px; }
+  .workflow small { font-size: 10px; }
+  .functional-card { padding: 18px; }
+  .section-heading { margin-bottom: 10px; }
+  .section-heading h2,
+  .share-page h2 { font-size: 21px; }
+  .drop-zone {
+    min-height: 92px;
+    padding: 12px;
+    gap: 10px;
+  }
+  .drop-icon {
+    width: 44px;
+    height: 44px;
+  }
+  .primary-button,
+  .secondary-button,
+  .receive-button,
+  .reset-button,
+  .cancel-button { min-height: 44px; }
+  .primary-button { margin-top: 10px; }
+  .section-divider {
+    height: 20px;
+    margin: 4px 0 2px;
+  }
+  .receive-row input,
+  .receive-button { height: 46px; }
+  .app-footer {
+    min-height: 38px;
+    font-size: 11px;
+  }
+}
+
+@media (min-width: 900px) and (max-height: 640px) {
+  .brand-header { height: 52px; }
+  .main-grid { padding: 6px 0; }
+  .hero-copy h1 { font-size: clamp(38px, 6vh, 46px); }
+  .cross-device-illustration { height: 112px; }
+  .workflow small { display: none; }
+  .functional-card { padding: 14px; }
+  .drop-zone { min-height: 78px; }
+  .file-list { max-height: 100px; }
+  .app-footer { min-height: 34px; }
+}
+
 @media (max-width: 1199px) {
   .site-shell, .receiver-shell { width: min(1120px, calc(100% - 40px)); }
   .main-grid { grid-template-columns: minmax(0, 52fr) minmax(400px, 48fr); gap: 24px; }
