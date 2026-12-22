@@ -203,7 +203,10 @@ a { color: inherit; }
   width: 260px;
   height: 164px;
   position: relative;
-  filter: drop-shadow(0 18px 22px rgba(0, 0, 0, 0.24));
+  filter:
+    drop-shadow(0 0 2px rgba(255, 255, 255, .68))
+    drop-shadow(0 0 9px rgba(255, 255, 255, .22))
+    drop-shadow(0 18px 22px rgba(0, 0, 0, .24));
 }
 
 .illustration-laptop img,
@@ -352,7 +355,10 @@ a { color: inherit; }
   width: 82px;
   height: 150px;
   position: relative;
-  box-shadow: 0 18px 22px rgba(0, 0, 0, 0.24);
+  filter:
+    drop-shadow(0 0 2px rgba(255, 255, 255, .68))
+    drop-shadow(0 0 9px rgba(255, 255, 255, .22))
+    drop-shadow(0 18px 22px rgba(0, 0, 0, .24));
 }
 
 .phone-screen-content {
