@@ -216,6 +216,8 @@ a { color: inherit; }
   z-index: 1;
 }
 
+.phone-frame-mobile { display: none; }
+
 .laptop-screen-content {
   position: absolute;
   left: 12.5%;
@@ -1049,15 +1051,24 @@ a { color: inherit; }
   .cross-device-illustration {
     display: flex;
     justify-content: flex-start;
-    height: 112px;
+    height: 150px;
     margin: 2px 0 8px;
   }
   .illustration-laptop,
   .transfer-path { display: none; }
   .illustration-phone {
-    width: 82px;
-    height: 102px;
+    width: 78px;
+    height: 150px;
   }
+  .phone-screen-content {
+    clip-path: inset(3.5% 7.5% 3% 7.5% round 6%);
+  }
+  .phone-screen-content .material-icons-round {
+    font-size: 26px;
+    transform: none;
+  }
+  .phone-frame-desktop { display: none; }
+  .phone-frame-mobile { display: block; }
   .workflow { margin-top: 18px; }
   .workflow h2 { font-size: 20px; }
   .workflow ol { grid-template-columns: 1fr; gap: 8px; }

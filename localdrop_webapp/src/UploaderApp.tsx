@@ -112,7 +112,8 @@ function CrossDeviceIllustration() {
         <div className="phone-screen-content">
           <span className="material-icons-round">download</span>
         </div>
-        <img src="/phone-frame.png" alt="" aria-hidden="true" />
+        <img className="phone-frame-desktop" src="/phone-frame.png" alt="" aria-hidden="true" />
+        <img className="phone-frame-mobile" src="/mobile-phone-frame.png" alt="" aria-hidden="true" />
       </div>
     </div>
   );
