@@ -101,7 +101,20 @@ function CrossDeviceIllustration() {
     <div className="cross-device-illustration" aria-label="Files transferring between devices" role="img">
       <div className="illustration-laptop">
         <div className="laptop-screen-content">
-          <span className="device-file"><span className="material-icons-round">insert_drive_file</span></span>
+          <div className="device-mini-ui laptop-mini-ui">
+            <div className="mini-brand">
+              <span className="mini-brand-mark material-icons-round">bolt</span>
+              <strong>LocalDrop</strong>
+            </div>
+            <div className="laptop-mini-body">
+              <strong className="laptop-mini-title">Drop it.<br />Share it.</strong>
+              <div className="laptop-mini-drop">
+                <span className="material-icons-round">cloud_upload</span>
+                <span>Choose files</span>
+              </div>
+              <div className="laptop-mini-action">Create drop</div>
+            </div>
+          </div>
         </div>
         <img src="/laptop-frame.png" alt="" aria-hidden="true" />
       </div>
@@ -110,7 +123,21 @@ function CrossDeviceIllustration() {
       </div>
       <div className="illustration-phone">
         <div className="phone-screen-content">
-          <span className="material-icons-round">download</span>
+          <div className="device-mini-ui phone-mini-ui">
+            <div className="mini-brand">
+              <span className="mini-brand-mark material-icons-round">bolt</span>
+              <strong>LocalDrop</strong>
+            </div>
+            <strong className="phone-mini-title">Drop it.<br />Share it.</strong>
+            <div className="phone-mini-card">
+              <strong>Send files</strong>
+              <span className="phone-mini-upload">
+                <span className="material-icons-round">cloud_upload</span>
+                Choose files
+              </span>
+              <span className="phone-mini-action">Create drop</span>
+            </div>
+          </div>
         </div>
         <img className="phone-frame-desktop" src="/phone-frame.png" alt="" aria-hidden="true" />
         <img className="phone-frame-mobile" src="/mobile-phone-frame.png" alt="" aria-hidden="true" />
